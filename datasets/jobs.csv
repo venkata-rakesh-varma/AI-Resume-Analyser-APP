@@ -1,0 +1,8 @@
+title,company,description,experience_level,location,skills
+Python Developer,TechSoft,"Develop APIs using Python FastAPI and PostgreSQL",Fresher,Hyderabad,"Python;FastAPI;SQL;PostgreSQL;Git"
+Data Engineer,DataWorks,"Build ETL pipelines using Python SQL Apache Spark AWS and Airflow",Fresher,Bangalore,"Python;SQL;Apache Spark;AWS;Apache Airflow"
+Cloud Engineer,CloudTech,"Manage cloud infrastructure using AWS Linux Docker and Kubernetes",Fresher,Hyderabad,"AWS;Linux;Docker;Kubernetes;Python"
+ML Engineer,AI Labs,"Develop machine learning models using Python scikit-learn and NLP",1-2 Years,Bangalore,"Python;Machine Learning;scikit-learn;NLP;SQL"
+Full Stack Developer,WebWorks,"Build web applications using React Node.js Express and MongoDB",Fresher,Remote,"React;Node.js;Express;MongoDB;JavaScript"
+Java Developer,CodeWorks,"Develop enterprise applications using Java Spring Boot and SQL",Fresher,Chennai,"Java;Spring Boot;SQL;PostgreSQL;Git"
+AWS Data Engineer,CloudData,"Build cloud data pipelines using AWS Glue Redshift S3 and Python",1-2 Years,Remote,"AWS;AWS Glue;Amazon Redshift;Amazon S3;Python;SQL"

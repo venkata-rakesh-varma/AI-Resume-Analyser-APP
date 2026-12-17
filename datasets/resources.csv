@@ -1,0 +1,29 @@
+title,skill_name,url,description
+Official Python Tutorial,Python,https://docs.python.org/3/tutorial/,Comprehensive official guide covering Python syntax data structures functions modules object-oriented programming and standard library.
+Real Python Learning Paths,Python,https://realpython.com/learning-paths/,Structured Python tutorials covering core language fundamentals web APIs testing and data engineering workflows.
+FastAPI Official Documentation,FastAPI,https://fastapi.tiangolo.com/tutorial/,Step-by-step official FastAPI guide covering path operations Pydantic validation dependency injection security and async endpoints.
+PostgreSQL Official Tutorial,PostgreSQL,https://www.postgresql.org/docs/current/tutorial.html,Official PostgreSQL documentation introducing SQL queries joins schemas indexing transactions and database administration.
+PostgreSQL Tutorial (postgresqltutorial.com),PostgreSQL,https://www.postgresqltutorial.com/,Practical SQL and PostgreSQL exercises covering SELECT joins CTEs window functions and performance tuning.
+SQLBolt Interactive SQL Lessons,SQL,https://sqlbolt.com/,Interactive SQL lessons and exercises covering filtering joins aggregations subqueries and schema design.
+Mode SQL Tutorial,SQL,https://mode.com/sql-tutorial/,Applied SQL tutorial covering analytical queries aggregations joins window functions and query optimization.
+Pro Git Book,Git,https://git-scm.com/book/en/v2,Official Pro Git book explaining branching merging rebasing pull requests and distributed version control workflows.
+Apache Spark Programming Guide,Apache Spark,https://spark.apache.org/docs/latest/rdd-programming-guide.html,Official Apache Spark documentation covering distributed datasets transformations actions Spark SQL and DataFrames.
+PySpark SQL and DataFrames Guide,Apache Spark,https://spark.apache.org/docs/latest/api/python/getting_started/index.html,Hands-on PySpark guide for building scalable ETL pipelines with DataFrames Spark SQL and partitioned data.
+AWS Cloud Practitioner Essentials,AWS,https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/,Core AWS cloud concepts covering IAM EC2 S3 VPC compute storage networking and cloud security best practices.
+AWS Glue Developer Guide,AWS Glue,https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html,Official AWS Glue documentation on serverless ETL jobs Data Catalog crawlers PySpark scripts and data lake pipelines.
+Apache Airflow Documentation,Apache Airflow,https://airflow.apache.org/docs/apache-airflow/stable/tutorial/fundamentals.html,Official Apache Airflow tutorial covering DAGs operators task dependencies scheduling sensors and pipeline orchestration.
+Linux Journey,Linux,https://linuxjourney.com/,Interactive Linux fundamentals covering shell commands file permissions processes networking systemd and bash scripting.
+Docker Get Started Guide,Docker,https://docs.docker.com/get-started/,Official Docker documentation explaining containers images Dockerfiles multi-stage builds volumes and Docker Compose.
+Kubernetes Basics Tutorial,Kubernetes,https://kubernetes.io/docs/tutorials/kubernetes-basics/,Official Kubernetes interactive tutorial covering pods deployments services scaling rolling updates and cluster architecture.
+Google Machine Learning Crash Course,Machine Learning,https://developers.google.com/machine-learning/crash-course,Practical machine learning curriculum covering supervised learning gradient descent feature engineering regularization and evaluation metrics.
+scikit-learn User Guide,scikit-learn,https://scikit-learn.org/stable/user_guide.html,Official scikit-learn guide covering classification regression clustering pipelines cross-validation and model selection.
+Hugging Face NLP Course,NLP,https://huggingface.co/learn/nlp-course/,Practical NLP course covering tokenization transformers text classification semantic embeddings and fine-tuning language models.
+React Official Learn Guide,React,https://react.dev/learn,Official React documentation teaching components props state hooks effects and modern single-page application patterns.
+Node.js Official Learn Guide,Node.js,https://nodejs.org/en/learn/getting-started/introduction-to-nodejs,Official Node.js guide covering the event loop asynchronous programming modules REST APIs and package management.
+Express.js Guide,Express,https://expressjs.com/en/guide/routing.html,Official Express documentation on routing middleware error handling REST API structure and static file serving.
+MongoDB University & Manual,MongoDB,https://www.mongodb.com/docs/manual/crud/,Official MongoDB documentation covering document modeling CRUD operations indexing and the aggregation pipeline.
+MDN JavaScript Guide,JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide,Comprehensive MDN JavaScript reference covering closures promises async/await DOM manipulation and ES6+ modules.
+Oracle Java Tutorials,Java,https://docs.oracle.com/javase/tutorial/,Official Java tutorials covering OOP collections streams concurrency exception handling and JVM fundamentals.
+Spring Boot Official Guides,Spring Boot,https://spring.io/guides,Hands-on Spring Boot guides covering RESTful web services Spring Data JPA dependency injection and testing.
+Amazon Redshift Getting Started,Amazon Redshift,https://docs.aws.amazon.com/redshift/latest/gsg/getting-started.html,Official Amazon Redshift guide covering cloud data warehousing columnar storage distribution keys and COPY commands.
+Amazon S3 User Guide,Amazon S3,https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html,Official Amazon S3 documentation covering buckets object storage lifecycle policies IAM permissions and encryption.
